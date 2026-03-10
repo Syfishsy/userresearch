@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+data/
+tmp_task_xml/
+tmp_*.html
+tmp_*.js
+
+config/notify.json
+

@@ -1,0 +1,4 @@
+interface:
+  display_name: "交易猫游戏监控"
+  short_description: "运行、排查并维护交易猫游戏最新发布监控、日报和飞书推送。"
+  default_prompt: "Use $jiaoyimao-wzry-monitor to run or troubleshoot a Jiaoyimao game latest-publish monitoring workflow."
